@@ -4,8 +4,6 @@
 
 **Velocímetro digital e HUD customizável para o modo história/offline de GTA VI.**
 
-Desenvolvido do zero com foco em precisão, leveza e personalização completa em tempo real.
-
 ![Version](https://img.shields.io/badge/version-v0.1.0-red?style=for-the-badge)
 ![Platform](https://img.shields.io/badge/platform-GTA%20VI%20(Offline)-blue?style=for-the-badge)
 ![Dependency](https://img.shields.io/badge/dependency-Vice%20Hook-orange?style=for-the-badge)
