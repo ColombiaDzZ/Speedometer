@@ -14,7 +14,7 @@ Desenvolvido do zero com foco em precisão, leveza e personalização completa e
 <br>
 
 <!-- Substitua o link abaixo pelo link da imagem do banner no seu repositório -->
-<img src="banner.png" alt="Diaz Speedometer Banner" width="100%">
+<img src="https://i.postimg.cc/g0XZkjTq/speed.jpg" alt="Diaz Speedometer Banner" width="100%">
 
 </div>
 
