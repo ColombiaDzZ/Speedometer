@@ -20,8 +20,6 @@
 
 ## 📌 Sobre o Projeto
 
-O **Diaz Speedometer** é um mod de HUD automotivo escrito **100% à mão do zero**, sem reutilização de código-fonte de terceiros (utilizando layouts da comunidade apenas como inspiração visual).
-
 O objetivo é oferecer uma leitura limpa e completa do veículo em tempo real, com um diferencial marcante: **odômetro (quilometragem) individual para cada veículo** e um **menu de configuração integrado** para você adaptar o visual exatamente ao seu gosto.
 
 ---
