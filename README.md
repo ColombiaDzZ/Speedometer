@@ -22,29 +22,34 @@ Desenvolvido do zero com foco em precisão, leveza e personalização completa e
 
 ## 📌 Sobre o Projeto
 
-O objetivo é oferecer uma leitura limpa e completa do veículo em tempo real, com um diferencial marcante: **odômetro (quilometragem) individual para cada veículo** e um **menu de configuração integrado** para você adaptar o visual exatamente ao seu gosto.
+O objetivo é oferecer uma leitura limpa e completa do veículo em tempo real, com um diferencial marcante: **odômetro (quilometragem) individual para cada veículo**, **seta direcional funcional com desligamento automático** e um **menu de configuração integrado** para você adaptar o visual exatamente ao seu gosto.
 
 ---
 
 ## ✨ Principais Funcionalidades
 
 1. **📊 Velocímetro & RPM em Tempo Real**
-   - Indicador digital de velocidade (`MPH`) e marcha atual.
+   - Indicador digital de velocidade (`MPH` ou `KM/H`) e marcha atual.
    - Barra e leitura numérica de **RPM** responsiva à aceleração e trocas de marcha.
 
-2. **🛣️ Quilometragem Individual por Veículo (Diferencial)**
+2. **🚦 Seta Direcional Funcional & Auto-Desarme**
+   - Indicadores de seta apontando para fora do painel com **animação pulsante em verde** ao acionar.
+   - Suporte a teclado e D-pad do controle (sem interferir em comandos como o celular).
+   - **Cancelamento automático:** ao dar seta para um lado, virar o volante/câmera para acompanhar a curva e alinhar o veículo em linha reta, a seta desliga automaticamente.
+
+3. **🛣️ Quilometragem Individual por Veículo (Diferencial)**
    - Registro de **odômetro separado para cada carro** — cada veículo mantém a sua própria quilometragem acumulada (`KM`).
 
-3. **⛽ Marcador de Combustível**
+4. **⛽ Marcador de Combustível**
    - Indicador visual em barra e porcentagem exata do nível de gasolina do veículo atual.
 
-4. **🔧 Marcador de Dano do Motor**
+5. **🔧 Marcador de Dano do Motor**
    - Monitoramento da integridade mecânica do motor em barra e porcentagem (`0%` a `100%`), permitindo acompanhar o desgaste em tempo real.
 
-5. **📍 Distância até o Destino (GPS)**
+6. **📍 Distância até o Destino (GPS)**
    - Exibe diretamente no velocímetro a distância restante até o ponto marcado no mapa (`DESTINO`), sem precisar desviar o olhar para o minimapa.
 
-6. **🎨 Menu de Configuração Completo**
+7. **🎨 Menu de Configuração Completo**
    - **Posição livre:** Mova o velocímetro para qualquer lugar da tela.
    - **Escala/Tamanho:** Redimensione o HUD como preferir.
    - **Cores individuais:** Altere a cor de **cada elemento** separadamente (RPM, fundo, ícones, textos, combustível, dano do motor, etc.).
